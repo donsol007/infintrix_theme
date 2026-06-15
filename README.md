@@ -35,6 +35,6 @@ You can install this app using the [bench](https://github.com/frappe/bench) CLI:
 
 ```bash
 
-bench get-app https://github.com/Infintrix-Technologies/infintrix_theme --branch develop
+bench get-app https://github.com/donsol007/infintrix_theme.git --branch develop
 bench install-app infintrix_theme
 
